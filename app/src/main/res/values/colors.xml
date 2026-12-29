@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ocean_deep">#FF06243F</color>
+    <color name="ocean_primary">#FF0B6E99</color>
+    <color name="ocean_bright">#FF1C9AD6</color>
+    <color name="ic_launcher_background">#FF06243F</color>
+</resources>
